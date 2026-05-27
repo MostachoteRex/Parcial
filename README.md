@@ -79,9 +79,3 @@ El script realiza 10 fases:
 - ✅ R² Score > 0.85 (excelente)
 - ✅ 100% reproducible (random_state=42)
 - ✅ Visualizaciones de alta calidad
-
----
-
-**Autor:** Tu Nombre  
-**Fecha:** 26 de mayo de 2026  
-**Materia:** Examen Final - Inteligencia Artificial
